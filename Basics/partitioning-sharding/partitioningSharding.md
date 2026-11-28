@@ -276,7 +276,7 @@ Hash-based sharding uses a hash of the partition key to distribute data across s
 
 ```mermaid
 flowchart LR
-    K[Key] --> H[Hash(key)]
+    K[Key] --> H["Hash(key)"]
     H --> M[Map to shard bucket]
     M --> S[Target shard]
 ```
